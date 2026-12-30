@@ -1,0 +1,11 @@
+{
+  "date": "2031-05-03",
+  "items": [
+    {"category":"Sayur","name":"Wortel","qty":2,"unit":"kg","early":2},
+    {"category":"Lauk","name":"Tahu","qty":48,"unit":"bj","early":8},
+    {"category":"Lauk","name":"Tempe","qty":66,"unit":"bj","early":8},
+    {"category":"Lauk","name":"Udang","qty":4,"unit":"kg","early":1},
+    {"category":"Keringan","name":"Jinten","qty":3,"unit":"kg"},
+    {"category":"Keringan","name":"Snack manis","qty":null,"unit":"pcs","note":"Perlu dicek: 110 atau 170"}
+  ]
+}

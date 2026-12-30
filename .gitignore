@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.xlsx
+*.tsv
+*.png
+*.webp
+*.jpg
+.env*
+*.json
+!examples/demo.json
+private/
+hasil*/

@@ -1,0 +1,4 @@
+interface:
+  display_name: "List Order DOS"
+  short_description: "Ubah foto pesanan DOS menjadi Excel tervalidasi"
+  default_prompt: "Gunakan $list-order-dos untuk memproses foto pesanan ini dan memeriksa kiriman awal."
