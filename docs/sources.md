@@ -10,3 +10,7 @@ Diperiksa pada sesi penyusunan 30 Desember 2026. Referensi eksternal hanya ditau
 |[openpyxl](https://openpyxl.readthedocs.io/en/stable/tutorial.html), dokumentasi pustaka|Saat memperbarui penulis Excel, cek save dan load_workbook. Tes memakai 3.1.5|
 |[Git bundle](https://git-scm.com/docs/git-bundle), manual Git|Untuk serah terima tanpa remote, uji verify dan clone dari bundle|
 |[Checkout 4.2.2](https://github.com/actions/checkout/commit/11bd71901bbe5b1630ceea73d27597364c9af683), kode CI|Saat memperbarui CI periksa commit yang dipin dan izin token|
+
+## Kamus versi 1.1.0
+
+Pemilik mengizinkan publikasi data olahan dari sheet Rekap Item tanggal 30 Desember 2026. [CSV](../list-order-dos/references/rekap-item.csv) mempertahankan kolom Kategori, NamaItem dan Satuan untuk semua baris bernomor. Abaikan total dan seluruh statistik. Angka dalam nama produk seperti ukuran kemasan tetap bagian dari nama. Saat memperbarui, periksa perubahan per kombinasi, pertahankan variasi satuan, tinjau semua teks dan sesuaikan tes cakupan setelah memeriksa sumber. Jangan menyimpan workbook di repo.

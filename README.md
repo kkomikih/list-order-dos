@@ -1,4 +1,4 @@
-# List Order DOS · 1.0.0
+# List Order DOS · 1.1.0
 
 Dari foto belanja dapur ke Excel dua tab. Agen membaca sumber dan menilai koreksi. Program lokal membuat workbook dari JSON, memeriksa tipe sel dan membatasi kiriman awal agar tidak melebihi total. Program tidak mengenali tulisan tangan sendiri.
 
@@ -38,3 +38,13 @@ Tanpa penglihatan atau transkripsi, pembacaan foto tidak didukung. Tanpa penulis
 ## Pemeliharaan
 
 Reproduksi temuan baru dengan contoh sintetis, ukur dampak pada semua kasus, perbaiki aturan di satu sumber dan tambah tes. Tinjau ulang rujukan saat versi atau format berubah. Uji adapter pada host sebelum mengubah status kompatibilitas. Naikkan MAJOR bila kontrak berubah, MINOR untuk kemampuan baru, PATCH untuk koreksi. Catat hasil dan batas pengujian. Sebelum publikasi verifikasi izin, visibilitas, identitas remote, diff dan hasil CI. Jangan kirim folder kerja atau data asli.
+
+## Membaca tulisan yang samar
+
+Setelah pembacaan awal, agen dapat memeriksa [189 kombinasi dari 181 nama](list-order-dos/references/rekap-item.csv). Contoh dari akar repo
+
+~~~sh
+python list-order-dos/scripts/cari_item.py "krupuk udng"
+~~~
+
+Program menampilkan Krupuk Udang (bal) dan Krupuk Udang Besar (bj). Periksa lagi foto sesuai [aturan pencocokan](list-order-dos/SKILL.md). Program memeriksa potongan kata dan kemiripan ejaan, membatasi hasil hingga delapan nama, serta mempertahankan seluruh opsi satuan dan kategori per nama. Untuk penggunaan manual tanpa akses repo sertakan CSV bersama panduan utama. Unduh dari cabang main untuk versi terbaru.

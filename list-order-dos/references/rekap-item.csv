@@ -1,0 +1,190 @@
+Kategori,NamaItem,Satuan
+Buah,Buah Naga,kg
+Buah,Mangga Muda,kg
+Buah,Melon,bj
+Buah,Nanas,bj
+Buah,Pepaya,bj
+Buah,Pisang Ambon,sisir
+Buah,Pisang Raja,sisir
+Buah,Pisang Sanggar,sisir
+Buah,Semangka,bj
+Keringan,Abon Sapi,pak
+Keringan,Adem Sari Kaleng,pcs
+Keringan,"Air Mineral 1,5 L",pcs
+Keringan,Asam Jawa,bks
+Keringan,Baking Powder,bks
+Keringan,Beras @ 25 kg,sak
+Keringan,Beras Ketan,kg
+Keringan,Beras Ketan Hitam,kg
+Keringan,Beras Ketan Putih,kg
+Keringan,Bihun,bal
+Keringan,Bimoli,drg
+Keringan,Bunga Lawang,kg
+Keringan,Cornet,klg
+Keringan,Cornet yang Biasa,klg
+Keringan,Cuka,btl
+Keringan,Garam,bal
+Keringan,Gula Merah,kg
+Keringan,Gula Pasir,kg
+Keringan,Jamur Kancing,klg
+Keringan,Jinten,bks
+Keringan,Kacang Hijau,kg
+Keringan,Kacang Tanah,kg
+Keringan,Kara,dus
+Keringan,Kecap Asin,btl
+Keringan,Kecap Ikan,btl
+Keringan,Kecap Manis,bks
+Keringan,Kelewak,pak
+Keringan,Kemiri,kg
+Keringan,Ketumbar,kg
+Keringan,Kopi Kapten,bks
+Keringan,Krupuk Aci/Bawang,pcs
+Keringan,Krupuk Udang,bal
+Keringan,Krupuk Udang Besar,bj
+Keringan,Kulit Dimsum,bks
+Keringan,Kulit Pangsit,bks
+Keringan,Masako Ayam,lbr
+Keringan,Mayones,pcs
+Keringan,Merica,kg
+Keringan,Merica Bubuk,rtg
+Keringan,Mie Eko,dus
+Keringan,Minyak Wijen,btl
+Keringan,Nutrijel Kelapa Muda,pak
+Keringan,Oregano,btl
+Keringan,Ovalet,pak
+Keringan,Raja Rasa,btl
+Keringan,Roti Tawar,bks
+Keringan,Royco Ayam,lbr
+Keringan,Sambal,btl
+Keringan,Sarden,klg
+Keringan,Saus Teriyaki,btl
+Keringan,Saus Tiram,btl
+Keringan,Saus Tomat,btl
+Keringan,Selai,pcs
+Keringan,Sirup Hijau,btl
+Keringan,Sirup Merah,btl
+Keringan,Snack Jalangkote/Risol,pcs
+Keringan,Snack Manis,pcs
+Keringan,Soda Kue,pak
+Keringan,Sosis,bks
+Keringan,Soun,bal
+Keringan,SP,pcs
+Keringan,Spageti,pak
+Keringan,Susu Kental,klg
+Keringan,Susu UHT 1 L,pcs
+Keringan,Teh Celup,ktk
+Keringan,Tepung Beras,bks
+Keringan,Tepung Maizena,pak
+Keringan,Tepung Roti,kg
+Keringan,Tepung Segitiga Biru,bks
+Keringan,Tepung Tapioka,bks
+Keringan,Tepung Terigu,dus
+Keringan,Terasi,bks
+Keringan,Vanili Bubuk,bks
+Keringan,Vitsin @500 gr,pak
+Keringan,You C1000,dus
+Lauk,Ayam Potong,krs
+Lauk,Babat,kg
+Lauk,Daging,kg
+Lauk,Daging Giling,kg
+Lauk,Daging Rawon,kg
+Lauk,Ikan Asin,kg
+Lauk,Ikan Asin Keripik,kg
+Lauk,Ikan Asin Otek Besar,kg
+Lauk,Ikan Asin Tanpa Kepala,kg
+Lauk,Ikan Laut,krs
+Lauk,Paru,kg
+Lauk,Tahu,bj
+Lauk,Telur Asin,tray
+Lauk,Telur Ayam,ikt
+Lauk,Tempe,bj
+Lauk,Udang,kg
+Non-food,Baskom Plastik,pcs
+Non-food,Baygon,pcs
+Non-food,Gas,tbg
+Non-food,Kanebo,pcs
+Non-food,Kertas Nasi,ikt
+Non-food,Kertas Nasi,kg
+Non-food,Kresek Jumbo,ikt
+Non-food,Kresek Jumbo,kg
+Non-food,Kresek Kecil,ikt
+Non-food,Kresek Kecil,kg
+Non-food,Kresek Medium,ikt
+Non-food,Kresek Medium,kg
+Non-food,Nosy Refill,pcs
+Non-food,Plastik Es,kg
+Non-food,Plastik Sayur,ikt
+Non-food,Plastik Sayur,kg
+Non-food,Plastik Wrapping,pcs
+Non-food,Racun Kecoa,pcs
+Non-food,Sabun Colek,pcs
+Non-food,Sabun Cuci,dus
+Non-food,Sabun Mandi,pcs
+Non-food,Sarung Tangan Plastik,pak
+Non-food,Sunlight,pcs
+Non-food,Super Pell,pcs
+Non-food,Tisu,pcs
+Non-food,Vixal,btl
+Non-food,Wipol,btl
+Ransum Shipper & Non Shipper,Adem Sari,pcs
+Ransum Shipper & Non Shipper,"Air Mineral 1,5 L",pcs
+Ransum Shipper & Non Shipper,Mie,pcs
+Ransum Shipper & Non Shipper,Mie Goreng,dus
+Ransum Shipper & Non Shipper,Mie Kare/Kaldu,dus
+Ransum Shipper & Non Shipper,Oronamin C Drink,pcs
+Ransum Shipper & Non Shipper,Susu Kental Manis Sachet,dus
+Ransum Shipper & Non Shipper,UHT 1 L,pcs
+Ransum Shipper & Non Shipper,White Coffee Sachet,dus
+Ransum Shipper & Non Shipper,You C1000,dus
+Ransum Shipper & Non Shipper,You C1000,pcs
+Sayur,Bawang Bombay,kg
+Sayur,Bawang Merah,kg
+Sayur,Bawang Prey,kg
+Sayur,Bawang Putih,kg
+Sayur,Bayam,ikt
+Sayur,Buncis,kg
+Sayur,Bunga Kol,bj
+Sayur,Cabe Hijau,kg
+Sayur,Cabe Merah,kg
+Sayur,Cabe Tiung,kg
+Sayur,Cambah Panjang,kg
+Sayur,Cambah Pendek,kg
+Sayur,Daun Jeruk Purut,ikt
+Sayur,Daun Kemangi,ikt
+Sayur,Daun Kunyit,ikt
+Sayur,Daun Pandan,ikt
+Sayur,Daun Pisang,ikt
+Sayur,Daun Salam,ikt
+Sayur,Daun Selada,ikt
+Sayur,Daun Serai,ikt
+Sayur,Daun Singkong,ikt
+Sayur,Daun Sop,ikt
+Sayur,Gambas,bj
+Sayur,Jagung Muda,bj
+Sayur,Jahe,kg
+Sayur,Jamur Kuping,bks
+Sayur,Jantung Pisang,bj
+Sayur,Jeruk Nipis,kg
+Sayur,Kacang Panjang,ikt
+Sayur,Kangkung,ikt
+Sayur,Kelapa Tua Parut,bj
+Sayur,Kelapa Urap,bj
+Sayur,Kencur,kg
+Sayur,Kentang,kg
+Sayur,Kol,kg
+Sayur,Kunci,kg
+Sayur,Kunyit,kg
+Sayur,Labu Merah,bj
+Sayur,Labu Merah Tua,bj
+Sayur,Labu Siam,kg
+Sayur,Laos,kg
+Sayur,Pare,bj
+Sayur,Petai,ikt
+Sayur,Sawi Hijau,ikt
+Sayur,Sawi Putih,bj
+Sayur,Terong,ikt
+Sayur,Terong Bulat,kg
+Sayur,Timun,bj
+Sayur,Tomat,kg
+Sayur,Ubi Rambat,kg
+Sayur,Wortel,kg
